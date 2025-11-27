@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header with Video Background -->
+    <header>
+        <button id="darkModeToggle">🌙 Mode</button>
+        <video autoplay muted loop id="bg-video">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+
+
+        <div class="header-content">
+            <h1 id="heading">Mohammad Sahid Rain</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section-box">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Mohammad Sahid Rain, a passionate web developer skilled in HTML, CSS, JavaScript, PHP, and Java. I love creating clean and user-friendly websites and full web applications, working confidently on both the frontend and backend. Constantly learning new technologies is what keeps me updated in this fast-growing tech world, and I just love challenges that help me grow as a developer. Along with web development, I designed a Jurassic Park virtual game, through which I learned the mechanics of the game, 3D environments, and interactive user experiences. I love building meaningful digital experiences and bringing creative ideas into real, working projects.
+        </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-box">
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="https://imgs.search.brave.com/aiUKZzbHAfgs9i7kH3EqUS5MTQpOmpyfKaJOus-_iXc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9hcHBsaWNhdGlv/bi13ZWF0aGVyLW1v/YmlsZV85MjYxOTkt/Mzc2MzM4Mi5qcGc_/c2VtdD1haXNfaHli/cmlkJnc9NzQwJnE9/ODA">
+                <h3>Weather App</h3>
+                <p>A simple weather application built with HTML, CSS, and JavaScript. It fetches real-time weather data from an API and displays temperature, humidity, and conditions.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-box">
+        <h2>Contact Me</h2>
+
+        <form id="contact-form">
+            <label>Name:</label>
+            <input type="text" id="name" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Message:</label>
+            <textarea rows="5" required></textarea>
+
+            <button type="submit" id="btn">Submit</button>
+        </form>
+
+        <p id="display"></p>
+        <p id="message"></p>
+    </section>
+
+<footer>
+    <p>&copy; 2025 Mohammad Sahid Rain. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
